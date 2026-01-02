@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | FINESSE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Syncopate:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <script src="navbar.js"></script>
+
+    <div class="hero-3d-bg" style="z-index: -1;">
+        <div class="floating-pyramid">
+            <div class="side side1"></div>
+            <div class="side side2"></div>
+            <div class="side side3"></div>
+            <div class="side side4"></div>
+            <div class="base"></div>
+        </div>
+    </div>
+
+    <section class="page-container" style="padding: 150px 5% 50px; display: flex; justify-content: center;">
+        <div class="glass-form-container">
+            <h1 class="section-title" style="margin-bottom: 2rem;">Share Experience</h1>
+            <form id="feedback-form" onsubmit="event.preventDefault(); submitFeedback();">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>FULL NAME</label>
+                        <input type="text" id="fullname" placeholder="John Doe" required>
+                    </div>
+                    <div class="input-group">
+                        <label>EMAIL</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>MOBILE NUMBER</label>
+                        <input type="tel" id="mobile" placeholder="9876543210" pattern="[6-9][0-9]{9}"
+                            title="Please enter a valid 10-digit Indian mobile number" required>
+                    </div>
+                    <div class="input-group">
+                        <label>RATING</label>
+                        <div class="star-rating">
+                            <span onclick="setRating(1)">★</span>
+                            <span onclick="setRating(2)">★</span>
+                            <span onclick="setRating(3)">★</span>
+                            <span onclick="setRating(4)">★</span>
+                            <span onclick="setRating(5)">★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>COMMENTS</label>
+                    <textarea id="comments" placeholder="Tell us everything..." rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn-3d" style="width: 100%;">SUBMIT REVIEW</button>
+            </form>
+        </div>
+        <div id="success-modal" class="success-message">
+            <h2 style="font-family: var(--font-heading); color: var(--accent-gold); margin-bottom: 1rem;">THANK YOU</h2>
+            <p id="success-text" style="color: #fff; margin-bottom: 2rem;">Your feedback has been received.</p>
+            <button class="btn-3d" onclick="closeSuccessModal()">CLOSE</button>
+        </div>
+    </section>
+
+    <footer>
+        <div style="margin-bottom: 2rem;">
+            <a href="feedback.html" style="color: #666; font-size: 0.9rem; margin: 0 1rem;">Feedback</a>
+            <a href="contact.html" style="color: #666; font-size: 0.9rem; margin: 0 1rem;">Contact</a>
+        </div>
+        <p>&copy; 2025 FINESSE JEWELLERY. Created by Lakshy.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function setRating(n) {
+            const stars = document.querySelectorAll('.star-rating span');
+            stars.forEach((s, i) => {
+                s.style.color = i < n ? 'var(--accent-gold)' : '#333';
+                s.style.textShadow = i < n ? '0 0 10px var(--accent-gold)' : 'none';
+            });
+        }
+    </script>
+</body>
+
+</html>
