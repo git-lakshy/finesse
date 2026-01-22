@@ -352,6 +352,13 @@ function setup3DTiltEffect() {
 
 // Feedback Form Submission with Validation
 // Feedback Form Submission with Validation
+/*
+========================================
+LAB QUESTION 3 IMPLEMENTATION
+Description: Write the code written for feedback form validation
+where the field is email and mobile number.
+========================================
+*/
 function submitFeedback() {
     const nameInput = document.getElementById('fullname');
     const emailInput = document.getElementById('email');
