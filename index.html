@@ -13,6 +13,45 @@
         rel="stylesheet">
     <!-- Styles -->
     <link rel="stylesheet" href="styles.css">
+    <!-- 
+    ========================================
+    LAB QUESTION 8 IMPLEMENTATION
+    Description: Add a new section "About Christmas/New Year Special Offers" 
+    and apply appropriate styling using Internal CSS.
+    ========================================
+    -->
+    <style>
+        #special-offers {
+            background-color: #1a0505;
+            color: #fff;
+            padding: 4rem 5%;
+            text-align: center;
+            border-top: 2px solid var(--accent-gold);
+            border-bottom: 2px solid var(--accent-gold);
+            margin: 2rem 0;
+        }
+
+        #special-offers h2 {
+            font-family: var(--font-heading);
+            color: var(--accent-gold);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        #special-offers p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .offer-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border: 1px solid var(--accent-gold);
+            display: inline-block;
+            margin: 1rem;
+            width: 300px;
+        }
+    </style>
 </head>
 
 <body>
@@ -50,8 +89,23 @@
         </div>
     </div>
 
-    <!-- Featured Section -->
-    <!-- Featured Section Removed -->
+    <!-- Special Offers Section (Q8) -->
+    <section id="special-offers">
+        <h2>Christmas & Also New Year Special</h2>
+        <p>Celebrate the season with exclusive deals on premium collection.</p>
+
+        <div class="offer-card">
+            <h3>FLAT 25% OFF</h3>
+            <p>On all Diamond Chains</p>
+            <p style="color: var(--accent-gold); margin-top: 1rem;">Code: XMAS25</p>
+        </div>
+
+        <div class="offer-card">
+            <h3>BUY 1 GET 1</h3>
+            <p>On Minimalist Cuffs</p>
+            <p style="color: var(--accent-gold); margin-top: 1rem;">Code: NYE2025</p>
+        </div>
+    </section>
 
     <footer>
         <div style="margin-bottom: 2rem;">
