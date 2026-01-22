@@ -409,6 +409,22 @@ function submitFeedback() {
     document.getElementById('feedback-form').reset();
 }
 
+/*
+========================================
+LAB QUESTION 5 IMPLEMENTATION
+Description: Create a new button on the page that, when clicked, 
+performs a JavaScript action to hides/shows a section.
+========================================
+*/
+function toggleFormVisibility() {
+    const form = document.getElementById('feedback-form');
+    if (form.style.display === 'none') {
+        form.style.display = 'block';
+    } else {
+        form.style.display = 'none';
+    }
+}
+
 function closeSuccessModal() {
     const modal = document.getElementById('success-modal');
     modal.classList.remove('show');
