@@ -328,6 +328,18 @@ function renderCart() {
         `;
     }).join('');
 
+    /*
+    ========================================
+    LAB QUESTION 6 IMPLEMENTATION
+    Description: Update the cost calculation script to apply discount
+    logic where if the total is more than 1000, we will be applying 10% off.
+    ========================================
+    */
+    if (total > 1000) {
+        // Apply 10% discount
+        total = total * 0.90;
+    }
+
     totalEl.textContent = total.toLocaleString('en-IN', { minimumFractionDigits: 2 });
 }
 
