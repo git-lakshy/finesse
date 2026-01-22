@@ -142,6 +142,22 @@ const products = [
         price: 49999,
         image: "images/products/chains/tennis_chain.jpg",
         description: "Exquisite diamond tennis chain, fully iced out."
+    },
+    /*
+    ========================================
+    LAB QUESTION 1 IMPLEMENTATION
+    Description: Add a new product/service to the Products page 
+    and update the code so it is included.
+    Added Product: Diamond Tennis Chain (ID: 17)
+    ========================================
+    */
+    {
+        id: 17,
+        name: "Diamond Tennis Chain",
+        category: "chains",
+        price: 49999,
+        image: "images/products/chains/tennis_chain.jpg",
+        description: "Exquisite diamond tennis chain, fully iced out."
     }
 ];
 
