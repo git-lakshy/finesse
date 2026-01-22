@@ -1,6 +1,13 @@
 /* Global Design System */
 :root {
-    --bg-color: #0d0d0d;
+    /*
+    ========================================
+    LAB QUESTION 2 IMPLEMENTATION
+    Description: Modify CSS styling such as background color.
+    Action: Changed --bg-color from #0d0d0d to #1a1a1a
+    ========================================
+    */
+    --bg-color: #1a1a1a;
     --text-color: #e0e0e0;
     --accent-gold: #D4AF37;
     --accent-silver: #C0C0C0;
