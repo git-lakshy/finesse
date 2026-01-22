@@ -409,6 +409,21 @@ function submitFeedback() {
     document.getElementById('feedback-form').reset();
 }
 
+/*
+========================================
+LAB QUESTION 4 IMPLEMENTATION
+Description: Create a new button that clears the form 
+and displays a thank-you message.
+========================================
+*/
+function clearAndThank() {
+    document.getElementById('feedback-form').reset();
+    const modal = document.getElementById('success-modal');
+    document.getElementById('success-text').textContent = "Form cleared! Thank you for visiting.";
+    modal.style.display = 'block';
+    setTimeout(() => modal.classList.add('show'), 10);
+}
+
 function closeSuccessModal() {
     const modal = document.getElementById('success-modal');
     modal.classList.remove('show');
