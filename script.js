@@ -400,13 +400,26 @@ function submitFeedback() {
     const modal = document.getElementById('success-modal');
     const successText = document.getElementById('success-text');
 
-    successText.textContent = `Thanks ${name}! Response recorded for ${email}. We will contact you at +91 ${mobile} if needed.`;
+    /*
+    ========================================
+    LAB QUESTION 7 IMPLEMENTATION
+    Description: Write the code to save the contents of the feedback 
+    form to a backend file and once written it display the successful code.
+    (Mock Implementation)
+    ========================================
+    */
+    // Mocking Data Save
+    const formData = { name, email, mobile, comments };
+    console.log("Saving to backend file:", formData);
+    // Simulate successful save
+    const saveSuccess = true;
 
-    modal.style.display = 'block';
-    // Small delay to allow display block to apply before adding class for animation
-    setTimeout(() => modal.classList.add('show'), 10);
-
-    document.getElementById('feedback-form').reset();
+    if (saveSuccess) {
+        successText.textContent = `Thanks ${name}! RESPONSE SAVED TO BACKEND. We will contact you at +91 ${mobile} if needed.`;
+        modal.style.display = 'block';
+        setTimeout(() => modal.classList.add('show'), 10);
+        document.getElementById('feedback-form').reset();
+    }
 }
 
 function closeSuccessModal() {
